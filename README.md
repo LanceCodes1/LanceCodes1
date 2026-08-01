@@ -17,7 +17,7 @@ I don't just learn tech — I build tools that solve real problems for real peop
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Languages & Libraries**  
 `Python` `SQL / SQLite` `HTML` `CSS` `JavaScript` `TypeScript (foundations)`  
@@ -68,7 +68,7 @@ Contract project for MSI through Firme Coding. Completed testimonial component a
 
 ---
 
-## 🤝 Currently Working On
+##  Currently Working On
 
 - **Claude Corps Fellow Application** — Anthropic's fellowship placing AI-skilled early-career talent inside nonprofits (deadline July 17, 2026)
 - **AI Workshop Programming** — Designing AI literacy curriculum for reentry participants at Mass Liberation
@@ -76,7 +76,7 @@ Contract project for MSI through Firme Coding. Completed testimonial component a
 
 ---
 
-## 🌱 Background & Mission
+##  Background & Mission
 
 | Area | Detail |
 |------|--------|
@@ -88,7 +88,7 @@ Contract project for MSI through Firme Coding. Completed testimonial component a
 
 ---
 
-## 📫 Connect
+##  Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Lance%20Gonzalez-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/lance-o-gonzalez)
 [![GitHub](https://img.shields.io/badge/GitHub-LanceCodes1-181717?style=flat&logo=github)](https://github.com/LanceCodes1)
