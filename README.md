@@ -2,7 +2,7 @@
 
 **Building practical AI tools for nonprofits, workforce development, and community impact.**
 
-Los Angeles, CA | AmeriCorps California Justice Leaders Fellow | Next Chapter Fall '26 Fellow | The Knowledge House IF26 Alum
+Los Angeles, CA | AI Solutions Practitioner, OptimaNova AI | Next Chapter Fall '26 AI Builder | The Knowledge House IF26 Alum
 
 ---
 
