@@ -64,9 +64,11 @@ Website rebuild for a 25-year custom wire wheel shop in Bell Gardens, CA. Biling
 ---
 
 ### 🔹 [Haunted Hearse Tour](https://github.com/LanceCodes1/haunted-hearse-tour) (Next Chapter)
-> TypeScript
+> Next.js · TypeScript · Claude API · Neon Postgres · Prisma · Wikidata · Leaflet
 
-[ONE LINE: what the app does and the CRUD features]
+A campy horror road trip on the web. Pick one of 20 horror legends and the hearse pulls up to their grave: facts and a map pin from Wikidata, narration written live by Claude in the narrator voice you choose. Describe a tour and the AI plans a route you can save and share. Facts come only from Wikidata, the AI is told never to invent any, and every stop labels which part came from where.
+
+[Live demo](https://haunted-hearse-tour.vercel.app)
 
 ---
 
