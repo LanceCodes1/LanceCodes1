@@ -4,7 +4,7 @@
 
 Los Angeles, CA | AI Solutions Practitioner, OptimaNova AI | Next Chapter Fall '26 AI Builder | The Knowledge House IF26 Alum
 
-[Portfolio]([PORTFOLIO URL]) · [LinkedIn](https://www.linkedin.com/in/lance-o-gonzalez/)
+[Portfolio]([https://lance-gonzalez-portfolio.vercel.app/]) · [LinkedIn](https://www.linkedin.com/in/lance-o-gonzalez/)
 
 ---
 
