@@ -56,13 +56,6 @@ Drafts donor thank-you letters for nonprofit staff to review and send. Staff che
 
 ---
 
-### 🔹 [G Boyz Wire Wheels](https://github.com/LanceCodes1/g-boyz-wire-wheels) (client website)
-> Astro · Sanity CMS · Vercel
-
-Website rebuild for a 25-year custom wire wheel shop in Bell Gardens, CA. Bilingual (English and Spanish), with content the shop can update.
-
----
-
 ### 🔹 [Haunted Hearse Tour](https://github.com/LanceCodes1/haunted-hearse-tour) (Next Chapter)
 > Next.js · TypeScript · Claude API · Neon Postgres · Prisma · Wikidata · Leaflet
 
@@ -79,24 +72,26 @@ A five-person multi-agent system that triages support tickets. Triage, drafting,
 
 ---
 
-### 🔹 [First 90: Reentry Checklist](https://github.com/LanceCodes1/first-90-days-checklist)
-> HTML · CSS · JavaScript · GitHub Pages
+### 🔹 [Inventory Reorder Agent](https://github.com/LanceCodes1/inventory-reorder-agent)
+> Python · LangChain · DeepSeek · SQLite
 
-A first-90-days checklist for people coming home from incarceration, built from my own reentry and the people I work with as a reentry navigator. Vanilla JS with localStorage, deployed live on GitHub Pages. My first build with a full prompt log and small, frequent commits.
-
----
-
-### 🔹 [Prompt Playbook](https://github.com/LanceCodes1/prompt-playbook) (Next Chapter)
-> JavaScript
-
-A shared library of AI prompts that work, for people new to AI.
+An AI agent that checks stock, flags low items, and places reorders. A person has to approve before anything writes to the database.
 
 ---
 
-### 🔹 [MSI Medical School Website](https://github.com/LanceCodes1/starter-repo) (contract team project, Firme Coding)
-> Next.js · Tailwind CSS · shadcn/ui · Git branching · Jira/SCRUM
+### 🔹 [Trajectory Solutions RAG Chatbot](https://github.com/LanceCodes1/trajectory-solutions-rag-chatbot)
+> Python · ChromaDB · DeepSeek · Streamlit
 
-I built the testimonials component and tuition table using feature branches, pull requests, and a SCRUM workflow, and wrote the developer handoff notes.
+A customer support chatbot with retrieval, grounded answers, and conversational memory, end to end.
+
+---
+
+### More work
+
+- **[MSI Medical School Website](https://github.com/LanceCodes1/starter-repo)** (contract team project, Firme Coding): built the testimonials component and tuition table with feature branches, pull requests, and a SCRUM workflow. *Next.js · Tailwind · shadcn/ui*
+- **[G Boyz Wire Wheels](https://github.com/LanceCodes1/g-boyz-wire-wheels)** (client website, in progress): landing page for a 25-year custom wire wheel shop in Bell Gardens, CA, with a full bilingual rebuild underway. *Astro · Sanity CMS · Vercel*
+- **[First 90: Reentry Checklist](https://github.com/LanceCodes1/first-90-days-checklist)**: a first-90-days checklist for people coming home, built from my own reentry. My first build with a full prompt log and small, frequent commits. *Vanilla JS · GitHub Pages*
+- **[Prompt Playbook](https://github.com/LanceCodes1/prompt-playbook)**: a shared library of AI prompts that work, for people new to AI.
 
 ---
 
